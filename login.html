@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Notes App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-page">
+    <div class="auth-container">
+        <div class="auth-card">
+            <h1 class="auth-title">Welcome back</h1>
+            <p class="auth-subtitle">Sign in to continue with your notes.</p>
+
+            <form id="loginForm" class="auth-form">
+                <label class="auth-label" for="loginUsername">Username</label>
+                <input type="text" id="loginUsername" class="auth-input" placeholder="Your username" required>
+
+                <label class="auth-label" for="loginPassword">Password</label>
+                <input type="password" id="loginPassword" class="auth-input" placeholder="Your password" required>
+
+                <button type="submit" class="primary-button">Login</button>
+            </form>
+
+            <div id="authMessage" class="auth-message" style="display: none;"></div>
+
+            <div class="auth-links">
+                <a href="register.html">Need an account? Register</a>
+                <a href="index.html">Back to notes</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+</html>

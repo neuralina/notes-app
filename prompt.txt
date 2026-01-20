@@ -1,0 +1,5 @@
+create a simple project structure for a notes application using html, css, javascript
+create a simple html code for a application notes  with title input, note content teaxt area and save button
+create a simple css to make the notes app look neat
+use soft colors and a minimalist look
+create a simple javascript to save the note to localstorage and display it on the page
